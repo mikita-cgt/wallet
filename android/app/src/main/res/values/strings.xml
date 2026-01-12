@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">APMWalletBridge</string>
+    <string name="servicedesc">APM Wallet HCE Service</string>
+    <string name="aiddesc">APM Wallet Payment AID</string>
+</resources>
